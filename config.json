@@ -1,0 +1,8 @@
+{
+  "service": "voxforge-eu",
+  "module": "eu_upgrade.transcript_cleaner",
+  "edition": "eu",
+  "licence": "MIT",
+  "port": 8080,
+  "redact_pii": true
+}
